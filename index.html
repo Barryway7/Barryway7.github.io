@@ -135,7 +135,7 @@
 
 <h2>News</h2>
 <ul class="news">
-  <li><span class="date">Dec 2026</span><span>Presented <i>Fractional Memory or Missing Dimensions?</i>, my state-space modeling project on motor cortex, in Prof. Maryam Shanechi's EE 675.</span></li>
+  <li><span class="date">Dec 2026</span><span>Finished <i>Fractional Memory or Missing Dimensions?</i>, my state-space modeling project on motor cortex for Prof. Maryam Shanechi's EE 675 (final talk and report).</span></li>
   <li><span class="date">Oct 2026</span><span><i>The Dynamics Beneath Language</i> is under review.</span></li>
   <li><span class="date">Mar 2026</span><span>Completed the full Los Angeles Marathon! 🏃</span></li>
   <li><span class="date">Jan 2026</span><span>Joined Prof. Paul Bogdan's group at USC as a graduate researcher.</span></li>
@@ -179,7 +179,7 @@
 <div class="entry">
   <div class="head"><span class="what">Fractional Memory or Missing Dimensions? State-Space Models of Motor Cortex</span><span class="when">Aug 2026 – Dec 2026</span></div>
   <div class="where">Course Project, EE 675, USC — Prof. Maryam Shanechi</div>
-  <p class="desc">A fractional-order state-space model that nests the linear dynamical system, fit with exact Kalman/EM. On Neural Latents Benchmark data it gave small, consistent gains, but simulations showed the same gains arise from missing latent dimensions, so apparent long memory was not identifiable.</p>
+  <p class="desc">A Grünwald–Letnikov fractional-order state-space model that nests the linear dynamical system at α = 1 and stays linear-Gaussian, fit with exact Kalman/RTS/EM and a learned order per latent. On three Neural Latents Benchmark datasets (5-fold blocked CV) it beat the same-size LDS in 14 of 15 folds, but one extra latent dimension gained 2–5× more, and a memoryless LDS fit with too few latents reproduced both α̂ ≠ 1 and the gains. Conclusion: memory and missing dimensions are not identifiable here; the project yields a negative-control diagnostic for any added memory parameter in latent models.</p>
 </div>
 <div class="entry">
   <div class="head"><span class="what">Gallstones, Kidney Stones, and Cardiovascular–Kidney–Metabolic Progression</span><span class="when">May 2026 – Present</span></div>
