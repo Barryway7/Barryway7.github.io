@@ -85,11 +85,14 @@
   /* Project thumbnails */
   .proj { display: flex; gap: 1.1rem; align-items: flex-start; }
   .proj .thumb {
-    flex: 0 0 176px; width: 176px; height: 110px;
-    object-fit: contain; background: #fff;
-    border: 1px solid var(--rule); border-radius: 4px;
+    flex: 0 0 200px; width: 200px; height: 125px;
+    object-fit: cover; background: #0b1526;
+    border-radius: 6px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.08), 0 4px 14px rgba(11,21,38,0.14);
     margin-top: 0.25rem;
+    transition: transform .18s ease, box-shadow .18s ease;
   }
+  .proj:hover .thumb { transform: translateY(-2px); box-shadow: 0 2px 4px rgba(0,0,0,0.10), 0 10px 24px rgba(11,21,38,0.22); }
   .proj .body { flex: 1 1 auto; min-width: 0; }
 
   /* Experience / education entries */
@@ -121,7 +124,7 @@
     .entry .head { flex-direction: column; gap: 0; }
     .entry .when { white-space: normal; }
     .proj { flex-direction: column; gap: 0.4rem; }
-    .proj .thumb { width: 100%; max-width: 320px; height: auto; aspect-ratio: 8 / 5; flex-basis: auto; }
+    .proj .thumb { width: 100%; max-width: 360px; height: auto; aspect-ratio: 8 / 5; flex-basis: auto; }
   }
 </style>
 </head>
@@ -157,7 +160,7 @@
 
 <h2>Publications &amp; Preprints</h2>
 <div class="pub proj">
-  <img class="thumb" src="img/proj/tfrisk.svg" alt="Schematic: agents debating and a rising false-consensus risk forecast" loading="lazy">
+  <img class="thumb" src="img/proj/tfrisk.png" alt="Illustration: agents debating and a rising false-consensus risk forecast" loading="lazy">
   <div class="body">
   <span class="title">TF-Risk: Estimating False-Consensus Risk in Multi-Agent Systems with Time-Fractional Dynamics</span>
   <span class="authors">Gengshuo Liu*, <span class="me">Wei Fu*</span>, Italo Ivo Lima Dias Pinto, Yorie Nakahira, Paul Bogdan &nbsp;<span style="color:var(--muted)">(*equal contribution)</span></span>
@@ -165,7 +168,7 @@
 </div>
 </div>
 <div class="pub proj">
-  <img class="thumb" src="img/proj/dynlang.svg" alt="Schematic: token sequence mapped to a hidden-state trajectory" loading="lazy">
+  <img class="thumb" src="img/proj/dynlang.png" alt="Illustration: token sequence mapped to a hidden-state trajectory" loading="lazy">
   <div class="body">
   <span class="title">The Dynamics Beneath Language: A Statistical Physics-Inspired Framework for Analyzing Large Language Models</span>
   <span class="authors">Gengshuo Liu, Zhuoyuan Wang, Wei Yang, Xiaole Zhang, <span class="me">Wei Fu</span>, Jesse Thomason, Paul Bogdan, Yorie Nakahira</span>
@@ -173,7 +176,7 @@
 </div>
 </div>
 <div class="pub proj">
-  <img class="thumb" src="img/proj/lyap.svg" alt="Schematic: neural operator rolled out with a decreasing Lyapunov function" loading="lazy">
+  <img class="thumb" src="img/proj/lyap.png" alt="Illustration: neural operator rolled out with a decreasing Lyapunov function" loading="lazy">
   <div class="body">
   <span class="title">Lyapunov-Inspired Neural Operators for Stable Long-Rollout PDE Prediction</span>
   <span class="authors">Gengshuo Liu, Shixuan Li, Xiongye Xiao, <span class="me">Wei Fu</span>, Yucheng Zhao, Paul Bogdan</span>
@@ -181,7 +184,7 @@
 </div>
 </div>
 <div class="pub proj">
-  <img class="thumb" src="img/proj/stroke.svg" alt="Schematic: clinical features fed to ML models, evaluated with a ROC curve" loading="lazy">
+  <img class="thumb" src="img/proj/stroke.png" alt="Illustration: clinical features fed to ML models, evaluated with a ROC curve" loading="lazy">
   <div class="body">
   <span class="title">Exploratory Data Analysis and Machine Learning Models for Stroke Prediction</span>
   <span class="authors"><span class="me">Wei Fu</span></span>
@@ -192,7 +195,7 @@
 
 <h2>Research Experience</h2>
 <div class="entry proj">
-  <img class="thumb" src="img/proj/memory.svg" alt="Schematic: power-law versus exponential memory kernel" loading="lazy">
+  <img class="thumb" src="img/proj/memory.png" alt="Illustration: power-law versus exponential memory kernel" loading="lazy">
   <div class="body">
   <div class="head"><span class="what">University of Southern California</span><span class="when">Jan 2026 – Present</span></div>
   <div class="where">Graduate Researcher, advised by Prof. Paul Bogdan</div>
@@ -212,7 +215,7 @@
 </div>
 </div>
 <div class="entry proj">
-  <img class="thumb" src="img/proj/aou.svg" alt="Schematic: EHR cohort followed up for cardiovascular, kidney and metabolic events" loading="lazy">
+  <img class="thumb" src="img/proj/aou.png" alt="Illustration: EHR cohort followed up for cardiovascular, kidney and metabolic events" loading="lazy">
   <div class="body">
   <div class="head"><span class="what">Gallstones, Kidney Stones, and Cardiovascular–Kidney–Metabolic Progression</span><span class="when">May 2026 – Present</span></div>
   <div class="where">Research Collaborator (co-first author), Dept. of Urology, Eighth Affiliated Hospital, Sun Yat-sen University — with Prof. Zhaohui He</div>
@@ -220,7 +223,7 @@
 </div>
 </div>
 <div class="entry proj">
-  <img class="thumb" src="img/proj/twin.svg" alt="Schematic: rolling mill with physics plus data model predicting steel quality" loading="lazy">
+  <img class="thumb" src="img/proj/twin.png" alt="Illustration: rolling mill with physics plus data model predicting steel quality" loading="lazy">
   <div class="body">
   <div class="head"><span class="what">Digital Twin-Based Product Quality Prediction in Industrial Processes</span><span class="when">Nov 2024 – Jun 2025</span></div>
   <div class="where">Undergraduate Thesis, Northeastern University — advised by Prof. Minghai Jiao &amp; Chang Liu</div>
@@ -228,7 +231,7 @@
 </div>
 </div>
 <div class="entry proj">
-  <img class="thumb" src="img/proj/bully.svg" alt="Schematic: camera frame with tracked bounding boxes" loading="lazy">
+  <img class="thumb" src="img/proj/bully.png" alt="Illustration: camera frame with tracked bounding boxes" loading="lazy">
   <div class="body">
   <div class="head"><span class="what">Intelligent Monitoring System for School-Bullying Detection</span><span class="when">Jan 2022 – Sep 2023</span></div>
   <div class="where">Team Leader, Northeastern University — advised by Prof. Dongyue Chen</div>

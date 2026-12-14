@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" font-family="Helvetica, Arial, sans-serif"><rect width="240" height="150" fill="#ffffff"/>
-<g stroke="#333" stroke-width="1"><line x1="30" y1="18" x2="30" y2="108"/><line x1="30" y1="108" x2="226" y2="108"/></g>
-<path d="M30 24 C50 80,70 100,120 106 L226 107" stroke="#9aa0a6" stroke-width="2" fill="none" stroke-dasharray="4 2"/>
-<path d="M30 24 C40 60,60 74,100 84 S180 96,226 99" stroke="#c8463a" stroke-width="2.2" fill="none"/>
-<g font-size="9" fill="#333"><text x="128" y="122" text-anchor="middle">lag τ</text><text x="12" y="66" transform="rotate(-90 12 66)" text-anchor="middle">memory kernel</text>
-<text x="150" y="28" fill="#c8463a">— power law τ^(−α)</text><text x="150" y="40" fill="#9aa0a6">- - exponential</text></g>
-<text x="128" y="142" font-size="10.5" fill="#14508c" text-anchor="middle" font-weight="bold">fractional-order (long-memory) dynamics</text>
-</svg>
