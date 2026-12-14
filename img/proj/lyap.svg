@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" font-family="Helvetica, Arial, sans-serif"><rect width="240" height="150" fill="#ffffff"/><rect x="14" y="30" width="7" height="50" fill="#2c5d8f"/><rect x="21" y="30" width="7" height="50" fill="#4f80b0"/><rect x="28" y="30" width="7" height="50" fill="#8db3d6"/><rect x="35" y="30" width="7" height="50" fill="#d8e6f2"/><rect x="42" y="30" width="7" height="50" fill="#f2d6cf"/><rect x="49" y="30" width="7" height="50" fill="#e39a8c"/><rect x="56" y="30" width="7" height="50" fill="#c8463a"/><rect x="63" y="30" width="7" height="50" fill="#e39a8c"/><rect x="70" y="30" width="7" height="50" fill="#f2d6cf"/><rect x="77" y="30" width="7" height="50" fill="#d8e6f2"/>
+<text x="49" y="94" font-size="9" fill="#333" text-anchor="middle">u(x, t)</text>
+<defs><marker id="a" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#333"/></marker></defs>
+<path d="M88 55 h14" stroke="#333" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="106" y="38" width="44" height="34" rx="5" fill="#e8eff7" stroke="#14508c" stroke-width="1.5"/>
+<text x="128" y="53" font-size="9" fill="#14508c" text-anchor="middle">neural</text><text x="128" y="64" font-size="9" fill="#14508c" text-anchor="middle">operator</text>
+<path d="M150 55 C165 55,165 30,128 28 C100 27,95 40,104 44" stroke="#9aa0a6" stroke-width="1.2" fill="none" marker-end="url(#a)"/>
+<text x="168" y="30" font-size="8.5" fill="#333">roll out</text>
+<g stroke="#333" stroke-width="1"><line x1="170" y1="42" x2="170" y2="100"/><line x1="170" y1="100" x2="230" y2="100"/></g>
+<path d="M172 48 C185 70,200 84,228 92" stroke="#c8463a" stroke-width="2" fill="none"/>
+<text x="178" y="112" font-size="9" fill="#333">step t</text><text x="196" y="56" font-size="9" fill="#c8463a">V(u_t)</text>
+<text x="120" y="138" font-size="10.5" fill="#14508c" text-anchor="middle" font-weight="bold">Lyapunov-stable long rollouts</text>
+</svg>

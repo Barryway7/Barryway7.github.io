@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" font-family="Helvetica, Arial, sans-serif"><rect width="240" height="150" fill="#ffffff"/>
+<g font-size="9" fill="#333">
+<g stroke="#14508c" fill="#e8eff7"><rect x="12" y="112" width="30" height="16" rx="3"/><rect x="48" y="112" width="30" height="16" rx="3"/><rect x="84" y="112" width="30" height="16" rx="3"/><rect x="120" y="112" width="30" height="16" rx="3"/><rect x="156" y="112" width="30" height="16" rx="3"/></g>
+<g text-anchor="middle" fill="#14508c"><text x="27" y="123">The</text><text x="63" y="123">cat</text><text x="99" y="123">sat</text><text x="135" y="123">on</text><text x="171" y="123">…</text></g>
+<g stroke="#9aa0a6" stroke-dasharray="2 2"><line x1="27" y1="110" x2="30" y2="84"/><line x1="63" y1="110" x2="70" y2="58"/><line x1="99" y1="110" x2="108" y2="70"/><line x1="135" y1="110" x2="146" y2="40"/><line x1="171" y1="110" x2="186" y2="52"/></g>
+<path d="M30 84 C45 60,60 50,70 58 S95 80,108 70 S130 35,146 40 S175 60,186 52 S210 30,222 28" stroke="#c8463a" stroke-width="2" fill="none"/>
+<g fill="#c8463a"><circle cx="30" cy="84" r="3"/><circle cx="70" cy="58" r="3"/><circle cx="108" cy="70" r="3"/><circle cx="146" cy="40" r="3"/><circle cx="186" cy="52" r="3"/></g>
+<text x="14" y="20" fill="#333" font-size="9">hidden-state trajectory h(t)</text>
+<text x="196" y="123" fill="#333">tokens</text>
+<text x="120" y="146" fill="#14508c" font-size="10.5" font-weight="bold" text-anchor="middle">LLMs as non-Markovian dynamics</text>
+</g></svg>
